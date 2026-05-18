@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>山东吉达莱生物科技有限公司 - 创新生物科技，赋能绿色农业</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A7289',    // 科技蓝
+                        secondary: '#39B54A',  // 生命绿
+                        accent: '#FF9F1C',     // 活力橙
+                        dark: '#1E293B',       // 深灰
+                        light: '#F8FAFC'       // 浅灰
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- 导航栏 -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-white/95 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <i class="fa fa-flask text-primary text-2xl"></i>
+                <span class="text-xl font-bold text-primary">吉达莱生物</span>
+            </a>
+            <!-- 桌面导航 -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-dark hover:text-primary transition-colors">首页</a>
+                <a href="#about" class="text-dark hover:text-primary transition-colors">关于我们</a>
+                <a href="#products" class="text-dark hover:text-primary transition-colors">核心产品</a>
+                <a href="#technology" class="text-dark hover:text-primary transition-colors">技术优势</a>
+                <a href="#contact" class="text-dark hover:text-primary transition-colors">联系我们</a>
+            </nav>
+            <!-- 移动端菜单按钮 -->
+            <button id="menuBtn" class="md:hidden text-dark text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        <!-- 移动端导航菜单 -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="container mx-auto px-4 py-3 flex flex-col space-y-4">
+                <a href="#home" class="text-dark hover:text-primary py-2 transition-colors">首页</a>
+                <a href="#about" class="text-dark hover:text-primary py-2 transition-colors">关于我们</a>
+                <a href="#products" class="text-dark hover:text-primary py-2 transition-colors">核心产品</a>
+                <a href="#technology" class="text-dark hover:text-primary py-2 transition-colors">技术优势</a>
+                <a href="#contact" class="text-dark hover:text-primary py-2 transition-colors">联系我们</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区 -->
+    <section id="home" class="pt-24 md:pt-32 pb-16 md:pb-24 bg-gradient-to-br from-primary/90 to-primary">
+        <div class="container mx-auto px-4 text-center text-white">
+            <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold leading-tight text-shadow mb-4">
+                创新生物科技 <span class="text-accent">赋能绿色农业</span>
+            </h1>
+            <p class="text-[clamp(1rem,2vw,1.25rem)] max-w-3xl mx-auto mb-8 opacity-90">
+                山东吉达莱生物科技专注于氨基酸螯合技术研发与生产，为全球农业提供高效、绿色、环保的生物肥料解决方案
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#products" class="bg-secondary hover:bg-secondary/90 text-white font-semibold py-3 px-8 rounded-lg transition-all shadow-lg hover:shadow-xl">
+                    查看产品
+                </a>
+                <a href="#contact" class="bg-white/20 hover:bg-white/30 text-white font-semibold py-3 px-8 rounded-lg transition-all backdrop-blur-sm">
+                    联系我们
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark mb-4">
+                        <span class="text-primary">#</span> 关于吉达莱生物
+                    </h2>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        山东吉达莱生物科技有限公司位于山东省聊城市阳谷县，是一家专注于生物科技研发与生产的高新技术企业，致力于为全球农业提供优质生物肥料产品和技术解决方案。
+                    </p>
+                    <p class="text-gray-700 mb-8 leading-relaxed">
+                        公司投资2600万元，建成年产5000吨氨基酸发酵和1000吨牛奶发酵液的现代化生产线，为全球20余家龙头企业提供定制化原料，产品广泛应用于饲料、食品及农业领域。
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 text-center">
+                        <div class="p-4 bg-light rounded-lg">
+                            <i class="fa fa-flask text-primary text-3xl mb-2"></i>
+                            <h3 class="font-semibold text-lg">专业研发</h3>
+                            <p class="text-sm text-gray-600">专注氨基酸技术</p>
+                        </div>
+                        <div class="p-4 bg-light rounded-lg">
+                            <i class="fa fa-industry text-primary text-3xl mb-2"></i>
+                            <h3 class="font-semibold text-lg">先进生产</h3>
+                            <p class="text-sm text-gray-600">现代化生产线</p>
+                        </div>
+                        <div class="p-4 bg-light rounded-lg">
+                            <i class="fa fa-globe text-primary text-3xl mb-2"></i>
+                            <h3 class="font-semibold text-lg">全球合作</h3>
+                            <p class="text-sm text-gray-600">服务20+龙头企业</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://picsum.photos/id/184/800/600" alt="吉达莱生物科技生产基地" class="w-full h-auto rounded-xl shadow-xl object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心产品 -->
+    <section id="products" class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark mb-4">
+                    <span class="text-primary">#</span> 核心产品
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    我们专注于研发生产高效、绿色、环保的生物肥料产品，解决农业生产中的实际问题
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 产品1：氨基酸螯合系列 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/id/225/600/400" alt="氨基酸螯合系列产品" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">氨基酸螯合系列</h3>
+                        <p class="text-gray-600 mb-4">
+                            包含氨基酸螯合钙、镁、锌、硼等中微量元素，采用先进螯合技术，生物利用率高，有效解决作物缺素问题，促进作物生长，提高抗逆性。
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">全溶性</span>
+                            <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">高吸收率</span>
+                            <span class="bg-primary/10 text-primary text-xs px-3 py-1 rounded-full">无残留</span>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-primary font-medium hover:underline">
+                            了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品2：木糖黑啤水溶肥 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/id/237/600/400" alt="木糖黑啤水溶肥" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">木糖黑啤水溶肥</h3>
+                        <p class="text-gray-600 mb-4">
+                            独特配方含多种有机酸和碳基成分，双向调节土壤pH值，吸附土壤盐分，解决土壤板结、酸化、盐渍化问题，促进根系发育，提高作物产量和品质。
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary/10 text-secondary text-xs px-3 py-1 rounded-full">改土沃土</span>
+                            <span class="bg-secondary/10 text-secondary text-xs px-3 py-1 rounded-full">抗逆增产</span>
+                            <span class="bg-secondary/10 text-secondary text-xs px-3 py-1 rounded-full">绿色环保</span>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-primary font-medium hover:underline">
+                            了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- 产品3：磷酸二氢钾 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/id/252/600/400" alt="磷酸二氢钾" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">磷酸二氢钾</h3>
+                        <p class="text-gray-600 mb-4">
+                            高纯度晶体，全水溶性，用于保花保果、促进花芽分化、膨果上色、增甜，增强作物抗逆性，提高光合作用效率，防止早衰，适用于各类作物关键生长期。
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-accent/10 text-accent text-xs px-3 py-1 rounded-full">高纯度</span>
+                            <span class="bg-accent/10 text-accent text-xs px-3 py-1 rounded-full">全水溶</span>
+                            <span class="bg-accent/10 text-accent text-xs px-3 py-1 rounded-full">高效增产</span>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-primary font-medium hover:underline">
+                            了解详情 <i class="fa fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技术优势 -->
+    <section id="technology" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark mb-4">
+                    <span class="text-primary">#</span> 技术优势
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    我们坚持技术创新，以先进工艺和研发实力为核心竞争力，为客户提供卓越产品和服务
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-light rounded-lg p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-microscope text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">先进螯合技术</h3>
+                    <p class="text-gray-600 text-sm">
+                        采用专利螯合工艺，生产的氨基酸螯合物稳定常数适中，既能保证运输中稳定，又能在生物体内顺利分解释放养分
+                    </p>
+                </div>
+                <div class="bg-light rounded-lg p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-industry text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">现代化生产</h3>
+                    <p class="text-gray-600 text-sm">
+                        自动化生产线，严格质量控制，确保每一批产品都符合国际标准，年产5000吨氨基酸发酵产能
+                    </p>
+                </div>
+                <div class="bg-light rounded-lg p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-users text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">专业研发团队</h3>
+                    <p class="text-gray-600 text-sm">
+                        由生物工程、农业技术等领域专家组成，持续研发创新，为产品升级和技术服务提供强大支持
+                    </p>
+                </div>
+                <div class="bg-light rounded-lg p-6 text-center card-hover">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-certificate text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3">品质认证</h3>
+                    <p class="text-gray-600 text-sm">
+                        产品通过多项质量认证，符合环保标准，安全高效，广泛应用于有机农业和绿色食品生产
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 应用领域 -->
+    <section class="py-16 md:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark mb-4">
+                    <span class="text-primary">#</span> 应用领域
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    我们的产品广泛应用于各类农业场景，为不同作物提供精准营养解决方案
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white rounded-lg p-4 text-center shadow-sm card-hover">
+                    <img src="https://picsum.photos/id/304/200/200" alt="粮食作物" class="w-20 h-20 mx-auto mb-3 rounded-full object-cover">
+                    <h3 class="font-semibold text-primary">粮食作物</h3>
+                    <p class="text-xs text-gray-600">小麦、玉米、水稻等</p>
+                </div>
+                <div class="bg-white rounded-lg p-4 text-center shadow-sm card-hover">
+                    <img src="https://picsum.photos/id/102/200/200" alt="蔬菜水果" class="w-20 h-20 mx-auto mb-3 rounded-full object-cover">
+                    <h3 class="font-semibold text-primary">蔬菜水果</h3>
+                    <p class="text-xs text-gray-600">番茄、黄瓜、草莓等</p>
+                </div>
+                <div class="bg-white rounded-lg p-4 text-center shadow-sm card-hover">
+                    <img src="https://picsum.photos/id/155/200/200" alt="经济作物" class="w-20 h-20 mx-auto mb-3 rounded-full object-cover">
+                    <h3 class="font-semibold text-primary">经济作物</h3>
+                    <p class="text-xs text-gray-600">棉花、茶叶、烟草等</p>
+                </div>
+                <div class="bg-white rounded-lg p-4 text-center shadow-sm card-hover">
+                    <img src="https://picsum.photos/id/129/200/200" alt="花卉园艺" class="w-20 h-20 mx-auto mb-3 rounded-full object-cover">
+                    <h3 class="font-semibold text-primary">花卉园艺</h3>
+                    <p class="text-xs text-gray-600">鲜切花、盆栽、园林等</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-dark mb-4">
+                        <span class="text-primary">#</span> 联系我们
+                    </h2>
+                    <p class="text-gray-600 mb-8">
+                        无论您是想了解产品信息、寻求技术合作，还是有其他业务咨询，我们都将竭诚为您服务
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa fa-map-marker text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">公司地址</h3>
+                                <p class="text-gray-600">山东省聊城市阳谷县</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa fa-phone text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">联系电话</h3>
+                                <p class="text-gray-600">0635-XXXXXXX</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">电子邮箱</h3>
+                                <p class="text-gray-600">info@jidalai.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fa fa-clock-o text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg">营业时间</h3>
+                                <p class="text-gray-600">周一至周五 8:30-17:30</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                            <i class="fa fa-weixin"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                            <i class="fa fa-weibo"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                            <i class="fa fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-light rounded-xl p-6 md:p-8 shadow-lg">
+                        <h3 class="text-xl font-bold mb-6">发送咨询</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">姓名</label>
+                                <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="请输入您的姓名">
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">邮箱</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="请输入您的邮箱">
+                            </div>
+                            <div class="mb-4">
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">电话</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="请输入您的电话">
+                            </div>
+                            <div class="mb-6">
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-1">留言</label>
+                                <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-colors" placeholder="请输入您的咨询内容"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-semibold py-3 px-6 rounded-lg transition-all shadow-md hover:shadow-lg">
+                                提交咨询
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fa fa-flask text-secondary text-2xl"></i>
+                        <span class="text-xl font-bold">吉达莱生物</span>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-4">
+                        创新生物科技，赋能绿色农业，致力于为全球农业提供高效、绿色、环保的生物肥料解决方案
+                    </p>
+                    <p class="text-gray-500 text-xs">
+                        © 2026 山东吉达莱生物科技有限公司 版权所有
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">快速链接</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-secondary transition-colors">首页</a></li>
+                        <li><a href="#about" class="hover:text-secondary transition-colors">关于我们</a></li>
+                        <li><a href="#products" class="hover:text-secondary transition-colors">核心产品</a></li>
+                        <li><a href="#technology" class="hover:text-secondary transition-colors">技术优势</a></li>
+                        <li><a href="#contact" class="hover:text-secondary transition-colors">联系我们</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">产品中心</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-secondary transition-colors">氨基酸螯合系列</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">木糖黑啤水溶肥</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">磷酸二氢钾</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">定制化产品</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">联系我们</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fa fa-map-marker mr-2"></i> 山东省聊城市阳谷县</li>
+                        <li><i class="fa fa-phone mr-2"></i> 0635-XXXXXXX</li>
+                        <li><i class="fa fa-envelope mr-2"></i> info@jidalai.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('py-2', 'shadow-md');
+                navbar.classList.remove('py-3');
+            } else {
+                navbar.classList.add('py-3');
+                navbar.classList.remove('py-2', 'shadow-md');
+            }
+        });
+
+        // 移动端菜单切换
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    // 关闭移动端菜单
+                    document.getElementById('mobileMenu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
